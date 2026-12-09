@@ -10,7 +10,7 @@ export const profile = {
   links: {
     github: "https://github.com/carjes232",
     linkedin: "https://www.linkedin.com/in/dancarjes/",
-    email: "mailto:daniestebanc@hotmail.com",
+    email: "mailto:daniel@carjes232.dev",
     resume: "/resume.pdf",
     resumeLatamEnglish: "/resume-latam-en.pdf",
     resumeSpanish: "/resume-es.pdf",

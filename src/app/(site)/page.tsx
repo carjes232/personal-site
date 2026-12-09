@@ -152,7 +152,7 @@ export default function HomePage() {
           </p>
           <div className="flex flex-wrap gap-x-6 gap-y-2 pt-1 text-sm font-medium">
             <Link href="/about">More about me</Link>
-            <a href="mailto:daniestebanc@hotmail.com">daniestebanc@hotmail.com</a>
+            <a href="mailto:daniel@carjes232.dev">daniel@carjes232.dev</a>
           </div>
         </div>
 

@@ -3,7 +3,7 @@ Applied AI Engineer — Production Agents, LLM Evaluation & Forward Deployment
 
 Campinas, Brazil · Remote (UTC−3, overlaps US hours) · +55 (19) 99163-7317
 
-\mbox{daniestebanc@hotmail.com} · [linkedin.com/in/dancarjes](https://linkedin.com/in/dancarjes) · [github.com/carjes232](https://github.com/carjes232) · [danielcardenas.dev](https://danielcardenas.dev)
+\mbox{daniel@carjes232.dev} · [linkedin.com/in/dancarjes](https://linkedin.com/in/dancarjes) · [github.com/carjes232](https://github.com/carjes232) · [danielcardenas.dev](https://danielcardenas.dev)
 
 ## Profile
 

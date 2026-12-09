@@ -78,7 +78,7 @@ export function PortfolioHero() {
           </li>
           <li>
             <a
-              href="mailto:daniestebanc@hotmail.com"
+              href="mailto:daniel@carjes232.dev"
               className="inline-flex items-center gap-2 !text-hud-subtle hover:!text-hud-text"
             >
               <Mail aria-hidden="true" className="size-4" /> Email

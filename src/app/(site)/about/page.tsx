@@ -121,7 +121,7 @@ export default function AboutPage() {
               Résumé (PDF)
             </a>
             <a
-              href="mailto:daniestebanc@hotmail.com"
+              href="mailto:daniel@carjes232.dev"
               className="inline-flex items-center rounded-md border border-hud-border px-5 py-2.5 text-sm font-medium !text-hud-text transition hover:border-hud-subtle"
             >
               Email me

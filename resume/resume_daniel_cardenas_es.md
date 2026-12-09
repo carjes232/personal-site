@@ -3,7 +3,7 @@ Ingeniero de IA aplicada — Agentes en producción, evaluación de LLM y despli
 
 Campinas, Brasil · Remoto (UTC−3, horario compatible con EE. UU.) · +55 (19) 99163-7317
 
-\mbox{daniestebanc@hotmail.com} · [linkedin.com/in/dancarjes](https://linkedin.com/in/dancarjes) · [github.com/carjes232](https://github.com/carjes232) · [danielcardenas.dev](https://danielcardenas.dev)
+\mbox{daniel@carjes232.dev} · [linkedin.com/in/dancarjes](https://linkedin.com/in/dancarjes) · [github.com/carjes232](https://github.com/carjes232) · [danielcardenas.dev](https://danielcardenas.dev)
 
 ## Perfil
 
