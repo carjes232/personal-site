@@ -1,9 +1,9 @@
 # Daniel Esteban Cardenas Jerez
-Ingeniero de IA — Despliegue con equipos de negocio
+Ingeniero de IA aplicada — Agentes en producción, evaluación de LLM y despliegue
 
 Campinas, Brasil (Remoto LATAM / Américas) · +55 (19) 99163-7317
 
-\mbox{daniestebanc@hotmail.com} · [linkedin.com/in/dancarjes](https://linkedin.com/in/dancarjes) · [github.com/carjes232](https://github.com/carjes232) · [dev.danielcardenas.dev](https://dev.danielcardenas.dev)
+\mbox{daniestebanc@hotmail.com} · [linkedin.com/in/dancarjes](https://linkedin.com/in/dancarjes) · [github.com/carjes232](https://github.com/carjes232) · [danielcardenas.dev](https://danielcardenas.dev)
 
 ## Perfil
 
@@ -13,40 +13,43 @@ Ingeniero de IA. Trabajo directamente con equipos operativos para entender sus f
 
 **Lean Tech — Ingeniero de IA** · Contrato · Remoto · Feb 2026 – Presente
 
-- Lideré la ingeniería y el despliegue de Quiver en Microsoft Teams. Trabajé con calidad logística para mapear la redacción, edición y aprobación de procedimientos y diagramas.
-- Comparé el renderizado de Visio con archivos nativos y corregí problemas de edición con los analistas. Calidad mantuvo la aprobación final.
-- Asumí un agente de voz en producción. Mejoré el manejo de buzones y el cierre de llamadas, y probé fallos en conversaciones de uno y varios turnos.
-- Implementé integraciones en Python y TypeScript con revisión humana, registros de auditoría y recuperación de solicitudes fallidas.
+- Único ingeniero de Quiver, un asistente en Microsoft Teams que redacta SOP y diagramas de Visio editables para calidad logística; responsable de arquitectura, despliegue en AWS EC2 y soporte en producción. Los registros de octubre de 2026 muestran **32 solicitantes activos y 144 documentos iniciales**.
+- Reconstruí la generación de diagramas como un ciclo de tres agentes (orquestador, generador de scripts en Python y juez visual con corrección automática); detecté diferencias de renderizado en Visio antes del lanzamiento y corregí diseños editables con los analistas.
+- Asumí como único desarrollador una plataforma heredada de agentes de voz en Vapi (**36.897 llamadas registradas en el tercer trimestre de 2026**); corregí bucles de buzón de voz y el cierre de llamadas, y construí pruebas de un turno y simulaciones adversariales de varios turnos.
+- Auditoría retrospectiva por cohortes (finales de agosto vs. inicios de septiembre de 2026): **~70 % menos costo medio registrado por llamada con costo**. También implementé inicio de sesión con Google/Microsoft e integraciones con revisión humana y recuperación de solicitudes.
 
 **Solenium — Ingeniero de ML / Desarrollador de Firmware** · Medellín · Ene 2025 – Feb 2026
 
-- Lideré el componente ML de una plataforma de desagregación energética, integrando inferencia con Linux embebido/Yocto, telemetría, reentrenamiento y recuperación de dispositivos; operación históricamente reportada de **10 Hz e inferencia inferior a 2 segundos**.
-- Desarrollé visión para asistencia en campo con reconocimiento facial, detección de vida, OCR, operación offline e integración de APIs; apoyé depuración de dispositivos y entrega operativa.
+- Lideré el componente ML de una plataforma de desagregación energética, integrando inferencia con Linux embebido/Yocto, telemetría, reentrenamiento y recuperación de dispositivos, operando a **10 Hz con inferencia en menos de 2 segundos**.
+- Desarrollé visión por computador para control de asistencia en campo con reconocimiento facial, detección de vida, OCR, operación offline e integración de APIs; apoyé depuración de dispositivos y entrega operativa.
 
 **XM S.A. E.S.P. — Analista de Desarrollo de Mercados** · Medellín · Jul 2024 – Ene 2025
 
-- Construí reconciliación con Python/pandas entre bases de datos, archivos y APIs, generando reportes auditables y resolviendo discrepancias con las áreas involucradas.
+- En el operador del mercado eléctrico colombiano, construí conciliación de datos con Python/pandas/SQL entre bases de datos, archivos y APIs, generando reportes auditables y resolviendo discrepancias con las áreas involucradas.
 
-**Magnus — Ingeniero de Machine Learning (tiempo completo)** · Remoto · May 2023 – Jul 2024
+**Magnus — Ingeniero de Machine Learning** · Tiempo completo · Remoto · May 2023 – Jul 2024
 
-- Desarrollé aplicaciones con Azure OpenAI para simulación clínica, formación médica y análisis de respuestas de encuestas, con pruebas y evaluación de prompts y recuperación RAG.
+- Desarrollé aplicaciones con Azure OpenAI para simulación clínica, formación médica y análisis de respuestas de encuestas, con pruebas y evaluación de prompts.
+- Implementé RAG con FAISS y búsqueda vectorial en PostgreSQL detrás de APIs en Flask, y comparé embeddings de OpenAI, SBERT y Cohere para la calidad de recuperación.
 
-## Proyectos Seleccionados
+## Proyectos seleccionados
 
 - **RAG multilingüe:** FastAPI, BGE-M3, pgvector, modelos locales y citas; evaluación de recuperación y latencia.
-- **Automatización backend:** reconciliación idempotente Python/SQLite, políticas con vigencia, escrituras atómicas, identificadores deterministas y pruebas de regresión.
+- **Automatización backend:** conciliación idempotente Python/SQLite, políticas con vigencia, escrituras atómicas, identificadores deterministas y pruebas de regresión.
 - **Sistemas conectados:** telemetría ESP32/Azure MQTT/TLS, monitoreo con cámara/OCR y flujos confirmados de voz a inventario.
 
-## Competencias Técnicas
+## Competencias técnicas
 
-**IA y datos:** Python, agentes LLM, evaluación, RAG, LangGraph, Azure OpenAI, Gemini, PostgreSQL/pgvector, FAISS
+**IA y datos:** Python, agentes LLM, evaluación de LLM, RAG, embeddings, LangGraph, Azure OpenAI, Gemini, Vapi, SQL, PostgreSQL/pgvector, FAISS, pandas
 
-**Backend y plataforma:** FastAPI, TypeScript, React, REST, MCP, Docker, CI/CD, AWS, Azure, Linux
+**Backend y plataforma:** FastAPI, Flask, TypeScript, React, REST, MCP, Docker, GitHub Actions, AWS EC2, Azure, Linux
 
 **Embebidos:** C, STM32, FreeRTOS, ESP32, Yocto, MQTT, telemetría, OTA/recuperación
 
-## Educación e Idiomas
+## Educación e idiomas
 
-Ingeniería Física — Universidad Nacional de Colombia, 2025 · Certificados IBM de IA/Deep Learning e IA Generativa · AWS Academy Cloud Foundations
+Ingeniero Físico — Universidad Nacional de Colombia, 2025 · Promedio 4,5/5,0
 
-Inglés — C1 (IELTS 7,0) · Español — Nativo · Portugués — A2–B1 (autoevaluado; sin certificación)
+IBM AI Engineering Professional Certificate · IBM Generative AI Engineering with LLMs · Machine Learning Specialization (DeepLearning.AI/Stanford)
+
+Inglés — C1 (IELTS 7,0) · Español — Nativo · Portugués — Intermedio
