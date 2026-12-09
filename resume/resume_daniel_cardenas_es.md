@@ -1,24 +1,24 @@
 # Daniel Esteban Cardenas Jerez
 Ingeniero de IA aplicada — Agentes en producción, evaluación de LLM y despliegue
 
-Campinas, Brasil (Remoto LATAM / Américas) · +55 (19) 99163-7317
+Campinas, Brasil · Remoto (UTC−3, horario compatible con EE. UU.) · +55 (19) 99163-7317
 
 \mbox{daniestebanc@hotmail.com} · [linkedin.com/in/dancarjes](https://linkedin.com/in/dancarjes) · [github.com/carjes232](https://github.com/carjes232) · [danielcardenas.dev](https://danielcardenas.dev)
 
 ## Perfil
 
-Ingeniero de IA. Trabajo directamente con equipos operativos para entender sus flujos de trabajo y llevar soluciones a producción. Desarrollo agentes e integraciones con Python y TypeScript y los mejoro con evaluaciones y comentarios de los usuarios.
+Ingeniero de IA aplicada (ML profesional desde 2023). Trabajo directamente con equipos operativos desde el descubrimiento hasta el despliegue. Único ingeniero de un agente documental en producción en Microsoft Teams y de un agente de voz heredado (~37 mil llamadas por trimestre), responsable de arquitectura, despliegue, evaluación y soporte en Python y TypeScript. Formación en Ingeniería Física y experiencia en ML embebido.
 
 ## Experiencia
 
-**Lean Tech — Ingeniero de IA** · Contrato · Remoto · Feb 2026 – Presente
+**Lean Tech — Ingeniero de IA** · Contrato (tiempo completo) · Remoto · Feb 2026 – Presente
 
-- Único ingeniero de Quiver, un asistente en Microsoft Teams que redacta SOP y diagramas de Visio editables para calidad logística; responsable de arquitectura, despliegue en AWS EC2 y soporte en producción. Los registros de octubre de 2026 muestran **32 solicitantes activos y 144 documentos iniciales**.
-- Reconstruí la generación de diagramas como un ciclo de tres agentes (orquestador, generador de scripts en Python y juez visual con corrección automática); detecté diferencias de renderizado en Visio antes del lanzamiento y corregí diseños editables con los analistas.
-- Asumí como único desarrollador una plataforma heredada de agentes de voz en Vapi (**36.897 llamadas registradas en el tercer trimestre de 2026**); corregí bucles de buzón de voz y el cierre de llamadas, y construí pruebas de un turno y simulaciones adversariales de varios turnos.
-- Auditoría retrospectiva por cohortes (finales de agosto vs. inicios de septiembre de 2026): **~70 % menos costo medio registrado por llamada con costo**. También implementé inicio de sesión con Google/Microsoft e integraciones con revisión humana y recuperación de solicitudes.
+- Único ingeniero de Quiver, un asistente en Microsoft Teams que redacta SOP y diagramas de Visio editables para calidad logística; responsable de arquitectura, despliegue en AWS EC2 y soporte en producción. Agregué entornos DEV/PROD separados, alertas de retraso en Slack y recuperación de solicitudes. En octubre de 2026, **32 solicitantes generaron 144 documentos iniciales (105 SOP, 32 diagramas)**.
+- Reconstruí la generación de diagramas como un ciclo de tres agentes (orquestador, generador de scripts en Python y juez visual con corrección automática); detecté diferencias de renderizado en Visio antes del lanzamiento, comparé renderizadores con archivos de Visio de referencia para adoptar Aspose y corregí diseños editables con un analista.
+- Asumí como único desarrollador una plataforma heredada de agentes de voz en Vapi (**36.897 llamadas registradas en el tercer trimestre de 2026**); diagnostiqué bucles de buzón de voz de ~10 minutos, cambié a la detección de buzón de Vapi, reforcé la lógica de fin de llamada y construí pruebas de un turno y simulaciones adversariales de varios turnos.
+- Auditoría de costos de voz (retrospectiva, cohortes de finales de agosto vs. inicios de septiembre de 2026): **~70 % menos costo medio registrado por llamada con costo**; agregué inicio de sesión corporativo con Google/Microsoft.
 
-**Solenium — Ingeniero de ML / Desarrollador de Firmware** · Medellín · Ene 2025 – Feb 2026
+**Solenium — Ingeniero de ML / Desarrollador de Firmware** · Tiempo completo · Presencial · Medellín · Ene 2025 – Feb 2026
 
 - Lideré el componente ML de una plataforma de desagregación energética, integrando inferencia con Linux embebido/Yocto, telemetría, reentrenamiento y recuperación de dispositivos, operando a **10 Hz con inferencia en menos de 2 segundos**.
 - Desarrollé visión por computador para control de asistencia en campo con reconocimiento facial, detección de vida, OCR, operación offline e integración de APIs; apoyé depuración de dispositivos y entrega operativa.
@@ -35,7 +35,7 @@ Ingeniero de IA. Trabajo directamente con equipos operativos para entender sus f
 ## Proyectos seleccionados
 
 - **RAG multilingüe:** FastAPI, BGE-M3, pgvector, modelos locales y citas; evaluación de recuperación y latencia.
-- **Automatización backend:** conciliación idempotente Python/SQLite, políticas con vigencia, escrituras atómicas, identificadores deterministas y pruebas de regresión.
+- **Controles de ingeniería multiagente:** enrutamiento de modelos, worktrees de Git aislados, workers persistentes, callbacks durables y aceptación independiente del trabajo de los agentes.
 - **Sistemas conectados:** telemetría ESP32/Azure MQTT/TLS, monitoreo con cámara/OCR y flujos confirmados de voz a inventario.
 
 ## Competencias técnicas
@@ -50,6 +50,6 @@ Ingeniero de IA. Trabajo directamente con equipos operativos para entender sus f
 
 Ingeniero Físico — Universidad Nacional de Colombia, 2025 · Promedio 4,5/5,0
 
-IBM AI Engineering Professional Certificate · IBM Generative AI Engineering with LLMs · Machine Learning Specialization (DeepLearning.AI/Stanford)
+Certificados: IBM AI Engineering · IBM Generative AI Engineering with LLMs · Machine Learning (Stanford/DeepLearning.AI)
 
 Inglés — C1 (IELTS 7,0) · Español — Nativo · Portugués — Intermedio

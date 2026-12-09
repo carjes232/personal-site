@@ -1,24 +1,24 @@
 # Daniel Esteban Cardenas Jerez
 Applied AI Engineer — Production Agents, LLM Evaluation & Forward Deployment
 
-Campinas, Brazil (Remote LATAM / Americas) · +55 (19) 99163-7317
+Campinas, Brazil · Remote (UTC−3, overlaps US hours) · +55 (19) 99163-7317
 
 \mbox{daniestebanc@hotmail.com} · [linkedin.com/in/dancarjes](https://linkedin.com/in/dancarjes) · [github.com/carjes232](https://github.com/carjes232) · [danielcardenas.dev](https://danielcardenas.dev)
 
 ## Profile
 
-AI engineer who works directly with operations teams from discovery to rollout. I build and operate production agents, integrations, and review workflows with Python and TypeScript, and use feedback and evaluations to improve them after launch.
+Applied AI engineer (professional ML since 2023) who works directly with operations teams from discovery to rollout. Sole engineer on a production Microsoft Teams document agent and an inherited voice agent (~37k calls a quarter), owning architecture, deployment, evaluation and support in Python and TypeScript. Engineering Physics background with edge ML experience.
 
 ## Experience
 
-**Lean Tech — AI Engineer** · Contract · Remote · Feb 2026 – Present
+**Lean Tech — AI Engineer** · Contract (full-time) · Remote · Feb 2026 – Present
 
-- Sole engineer for Quiver, a Microsoft Teams assistant that drafts editable SOPs and Visio flowcharts for logistics QA; owned architecture, AWS EC2 deployment and production support. October 2026 records show **32 active requesters and 144 initial documents**.
-- Rebuilt flowchart generation as a three-agent loop (orchestrator, Python-script generator, visual judge with automated correction); caught Visio rendering mismatches before release and fixed editable layouts with analysts.
-- Took over an inherited Vapi voice-agent platform as sole developer (**36,897 recorded calls in Q3 2026**); fixed voicemail loops and call termination, and built single-turn tests and multi-turn adversarial simulations.
-- Retrospective cohort audit (late Aug vs. early Sep 2026): **~70% lower mean recorded cost per costed call**. Also shipped Google/Microsoft sign-in and integrations with human review and request recovery.
+- Sole engineer for Quiver, a Microsoft Teams assistant that drafts editable SOPs and Visio flowcharts for logistics QA; owned architecture, AWS EC2 deployment and production support. Added separate DEV/PROD environments, Slack delay alerts and request recovery. In October 2026, **32 requesters generated 144 initial documents (105 SOPs, 32 flowcharts)**.
+- Rebuilt flowchart generation as a three-agent loop (orchestrator, Python-script generator, visual judge with automated correction); caught Visio rendering mismatches before release, compared renderers against reference Visio files to adopt Aspose, and fixed editable layouts with an analyst.
+- Took over an inherited Vapi voice-agent platform as sole developer (**36,897 recorded calls in Q3 2026**); diagnosed ~10-minute voicemail loops, switched to Vapi voicemail detection, hardened end-call logic, and built single-turn tests and multi-turn adversarial simulations.
+- Voice cost audit (retrospective, late Aug vs. early Sep 2026 cohorts): **~70% lower mean recorded cost per costed call**; added Google/Microsoft corporate sign-in.
 
-**Solenium — ML Engineer / Firmware Developer** · Medellín · Jan 2025 – Feb 2026
+**Solenium — ML Engineer / Firmware Developer** · Full-time · On-site · Medellín · Jan 2025 – Feb 2026
 
 - Led the ML component of a smart-meter energy-disaggregation platform, integrating inference with embedded Linux/Yocto, telemetry, retraining and device recovery, running at **10 Hz with sub-2-second inference**.
 - Developed field-attendance computer vision with face matching, liveness, OCR, offline handling and API integration; supported physical-device debugging and operational handover.
@@ -35,7 +35,7 @@ AI engineer who works directly with operations teams from discovery to rollout. 
 ## Selected Projects
 
 - **Multilingual RAG:** FastAPI, BGE-M3, pgvector, local models and source citations; retrieval and latency evaluation.
-- **Backend automation:** idempotent Python/SQLite ledger reconciliation, effective-dated policies, atomic writes, deterministic payment keys and regression checks.
+- **Multi-agent engineering controls:** model routing, isolated Git worktrees, persistent workers, durable callbacks and independent acceptance of agent output.
 - **Connected systems:** ESP32/Azure MQTT/TLS telemetry, camera/OCR monitoring and confirmed voice-to-inventory workflows.
 
 ## Technical Skills
@@ -50,6 +50,6 @@ AI engineer who works directly with operations teams from discovery to rollout. 
 
 B.Sc. Engineering Physics — Universidad Nacional de Colombia, 2025 · GPA 4.5/5.0
 
-IBM AI Engineering Professional Certificate · IBM Generative AI Engineering with LLMs · DeepLearning.AI/Stanford Machine Learning Specialization
+Certificates: IBM AI Engineering · IBM Generative AI Engineering with LLMs · Stanford/DeepLearning.AI Machine Learning
 
 English — C1 (IELTS 7.0) · Spanish — Native · Portuguese — Intermediate
