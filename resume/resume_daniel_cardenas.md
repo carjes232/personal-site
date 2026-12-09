@@ -1,5 +1,5 @@
 # Daniel Esteban Cardenas Jerez
-AI & Systems Engineer — Applied AI, Backend & Edge ML
+AI Engineer — Forward-Deployed AI & Enterprise Workflows
 
 Campinas, Brazil (Remote LATAM / Americas) · +55 (19) 99163-7317
 
@@ -7,15 +7,17 @@ Campinas, Brazil (Remote LATAM / Americas) · +55 (19) 99163-7317
 
 ## Profile
 
-Engineering Physics graduate building practical AI systems across documents, voice workflows, operational data and connected devices. Combines Python/backend engineering with retrieval, evaluation, computer vision and embedded Linux. Turns model output into reviewable decisions through explicit state, authorization, provenance and failure handling.
+AI engineer who works directly with operations teams from discovery to rollout. I build and operate production agents, integrations, and review workflows with Python and TypeScript, and use feedback and evaluations to improve them after launch.
 
 ## Experience
 
 **Lean Tech — AI Engineer** · Remote · Feb 2026 – Present
 
-- Lead architecture, scope and release acceptance for Quiver, a production Teams document assistant serving **32 active document users and 144 first-delivered requests in October 2026**, including **105 SOP/work instructions and 32 flowcharts**; coordinate AI-assisted implementation of source, requester and delivery controls.
-- Own reliability and evaluation improvements for an inherited, collaboratively developed Spanish-language voice platform. Retrospective cohorts showed **~70.1% lower mean recorded cost among costed calls** ($0.150631 → $0.045053); missing billing and cohort differences limit causal interpretation.
-- Design reproducible prompt evaluations, separate confirmed from ambiguous failures, and preserve inconclusive comparisons rather than claim model superiority.
+- Led engineering, Teams rollout, and operations for Quiver. Worked directly with logistics QA analysts and managers to map how they draft, edit, and approve SOPs and flowcharts. QA retained sign-off.
+- QA leadership estimated **636 hours recovered over four months** (**159 hours per month on average**) and reported SOP preparation falling from **7 to 4 hours per document**.
+- Rebuilt editable Visio flowcharts, tested rendering alternatives against native files, and improved editing behavior with QA feedback after rollout.
+- Took over SST as sole developer of an inherited Vapi platform with **36,897 recorded calls in Q3 2026**; improved voicemail handling, call termination and contextual prompts, and added Google/Microsoft corporate sign-in.
+- Built cost-aware single-turn tests and multi-turn adversarial simulations with AI-assisted review. Retrospective audits showed ~70.1% lower mean recorded cost among costed calls; missing billing and different cohorts limit attribution.
 - Advise on CRM integration and contribute focused identity/delivery fixes; extend document and operational workflows with Python, TypeScript, APIs, SQL and human-review controls.
 
 **Solenium — ML Engineer / Firmware Developer** · Medellín · Jan 2025 – Feb 2026

@@ -17,11 +17,22 @@ export default function ProfilePage() {
         <p className="text-hud-subtle">{profile.location} · Reviewed {profile.reviewedOn}</p>
         <p className="leading-relaxed">{profile.summary}</p>
         <nav aria-label="Profile formats" className="flex flex-wrap gap-5 text-hud-accent underline">
-          <a href="/resume.pdf">Résumé PDF</a>
+          <a href={profile.links.resume}>Résumé (English)</a>
+          <a href={profile.links.resumeLatamEnglish}>Résumé (LATAM English)</a>
+          <a href={profile.links.resumeSpanish} lang="es">Currículum (español)</a>
           <a href="/profile.json">Profile JSON</a>
           <a href="/llms.txt">Plain-text project index</a>
         </nav>
       </header>
+      <section className="space-y-3">
+        <h2 className="text-2xl font-semibold">Selected deployment</h2>
+        <p>
+          I worked with logistics QA analysts and managers from workflow discovery
+          through the Quiver rollout in Microsoft Teams and subsequent improvements
+          to editable Visio flowcharts.
+        </p>
+        <p><Link className="text-hud-accent underline" href="/projects/quiver-multimodal-agent-operations">Read the Quiver case study</Link></p>
+      </section>
       <section className="space-y-4">
         <h2 className="text-2xl font-semibold">Experience</h2>
         <ul className="space-y-4">

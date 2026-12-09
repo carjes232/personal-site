@@ -1,6 +1,6 @@
 # Daniel Cardenas — professional portfolio
 
-A personal portfolio spanning applied AI, backend/data systems and embedded engineering. Case studies explain contribution, implementation, evidence and limitations; company source material and private operational records stay outside this repository.
+A personal portfolio focused on deploying AI with operations teams, from workflow discovery to production rollout and iteration. Quiver leads the case studies, with production voice agents, backend systems, and edge ML as supporting work. Company source material and private operational records stay outside this repository.
 
 ## Stack and development
 
@@ -22,10 +22,11 @@ On a shared host, bound build workers and use the existing capacity/admission pr
 - Notes: src/content/notes/*.mdx.
 - Schema: contentlayer.config.ts.
 - Public profile facts: src/lib/profile.ts.
-- Corrected English CV source: resume/resume_daniel_cardenas.md.
-- Rebuild public/resume.pdf with: bash resume/build-public.sh (requires pandoc and xelatex).
+- English CV source: resume/resume_daniel_cardenas.md.
+- LATAM English and Spanish CV sources: resume/resume_applied_ai_remote_latam.md and resume/resume_daniel_cardenas_es.md.
+- Rebuild the public résumé PDFs with: bash resume/build-public.sh (requires pandoc and xelatex).
 
-Keep experience, attribution and languages aligned across these surfaces. Portuguese is A2–B1, self-assessed. Synthetic reductions, observational comparisons and hypothetical projections must retain their scope. Platform activity is not personal output; delivered artifacts are not automatically accepted customer outcomes.
+Keep experience, attribution and languages aligned across these surfaces. Portuguese is A2–B1, self-assessed. For Quiver, QA leadership's four-month capacity estimate and the scoped Teams delivery counts have different sources. Preserve the attribution, cohort, and window when using either figure.
 
 ## Readable formats and discovery
 

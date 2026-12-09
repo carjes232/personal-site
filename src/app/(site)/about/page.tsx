@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 
 const DESCRIPTION =
-  "Daniel Cardenas is an applied AI engineer working across agent and voice workflows, backend services, and embedded edge systems.";
+  "Daniel Cardenas works with operations teams to discover, build, deploy, and improve production AI workflows.";
 
 export const metadata: Metadata = {
   title: "About",
@@ -48,6 +48,7 @@ const LANGUAGES = [
 ];
 
 const FOCUS = [
+  "Workflow discovery, deployment, and iteration with operations teams",
   "RAG, retrieval quality, and citation-aware LLM workflows",
   "Voice agents, multimodal documents, editable presentations, and reliable delivery",
   "Integration reviews, operational data products, and auditable workflows",
@@ -66,21 +67,20 @@ export default function AboutPage() {
             About
           </h1>
           <p className="font-display text-2xl leading-snug text-hud-text/90">
-            I build AI workflows that reduce repetitive work, and I care about
-            what happens to the output after it leaves the model.
+            I work alongside operations teams to understand their workflows and
+            turn what I learn into AI systems they can use in production.
           </p>
           <div className="space-y-5 text-base leading-relaxed text-hud-subtle">
             <p>
-              My professional LLM work began at Magnus, where I worked full-time as a
-              Machine Learning Engineer from May 2023 to July 2024. I contributed
-              Azure OpenAI integrations, prompt testing and RAG retrieval for
-              clinical-training and survey-feedback applications.
+              At Lean Tech, I worked directly with logistics QA analysts and managers to
+              understand how they map processes, edit flowcharts, and approve SOPs. I led
+              engineering and the Teams rollout of{" "}
+              <Link href="/projects/quiver-multimodal-agent-operations">Quiver</Link>,
+              then worked with analysts to improve how the exported diagrams behaved in Visio.
+              QA owns review, corrections, and sign-off on the drafts.
             </p>
             <p>
-              I work on architecture, qualification, and production ownership for a{" "}
-              <Link href="/projects/quiver-multimodal-agent-operations">process-documentation workflow</Link>{" "}
-              that turns shadowing conversations, source files, and revisions into an SOP and
-              flowchart people can inspect and edit. I also contribute to a{" "}
+              I also contribute to a{" "}
               <Link href="/projects/agentedge-slides-presentation-agent">presentation agent</Link>{" "}
               that creates editable slides from source material and checks the rendered deck
               before delivery.
@@ -108,8 +108,9 @@ export default function AboutPage() {
               with strict path and upload boundaries.
             </p>
             <p>
-              Across these projects the work is mostly the same: grounded evidence, clear state,
-              human review, and reliable delivery.
+              My professional LLM work began at Magnus, where I worked full-time as a
+              Machine Learning Engineer from May 2023 to July 2024 on Azure OpenAI,
+              prompt evaluation, and retrieval for clinical training and survey feedback.
             </p>
           </div>
           <div className="flex flex-wrap items-center gap-3 pt-2">
