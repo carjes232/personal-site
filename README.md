@@ -26,7 +26,7 @@ On a shared host, bound build workers and use the existing capacity/admission pr
 - LATAM English and Spanish CV sources: resume/resume_applied_ai_remote_latam.md and resume/resume_daniel_cardenas_es.md.
 - Rebuild the public résumé PDFs with: bash resume/build-public.sh (requires pandoc and xelatex).
 
-Keep experience, attribution and languages aligned across these surfaces. Portuguese is A2–B1, self-assessed. For Quiver, QA leadership's four-month capacity estimate and the scoped Teams delivery counts have different sources. Preserve the attribution, cohort, and window when using either figure.
+Keep experience, attribution and languages aligned across these surfaces. Portuguese is A2–B1, self-assessed. Preserve the scope and time window when using Quiver's October Teams delivery counts.
 
 ## Readable formats and discovery
 

@@ -99,7 +99,7 @@ export default function HomePage() {
   const projectCount = getAllProjects().length;
 
   return (
-    <div className="space-y-24 sm:space-y-32">
+    <div className="space-y-16 sm:space-y-24">
       <PortfolioHero />
 
       <section id="work" aria-labelledby="work-title" className="scroll-mt-8">
@@ -129,58 +129,6 @@ export default function HomePage() {
         </ol>
       </section>
 
-      <section aria-labelledby="evidence-title" className="space-y-10">
-        <div className="max-w-2xl space-y-3">
-          <h2 id="evidence-title" className="text-3xl text-hud-text sm:text-4xl">
-            Quiver in production
-          </h2>
-          <p className="text-base leading-relaxed text-hud-subtle">
-            I worked with logistics QA to fit SOP and flowchart drafting into
-            their Microsoft Teams workflow, with analysts responsible for review
-            and sign-off.
-          </p>
-        </div>
-
-        <div className="grid gap-10 rounded-lg border border-hud-border/80 bg-hud-surface p-6 sm:p-10 lg:grid-cols-[minmax(0,0.7fr)_minmax(0,1.3fr)] lg:gap-14">
-          <div>
-            <p className="font-display text-6xl leading-none tabular-nums text-hud-text sm:text-7xl">
-              159 h
-            </p>
-            <p className="mt-4 max-w-xs text-sm leading-relaxed text-hud-subtle">
-              per month on average, based on QA&apos;s four-month capacity estimate
-            </p>
-          </div>
-
-          <div className="space-y-6 text-sm leading-relaxed">
-            <p className="text-base text-hud-text/90">
-              QA leadership estimated 636 hours recovered across 212 documents
-              in four months.
-            </p>
-            <dl className="grid gap-5 sm:grid-cols-2">
-              <div className="space-y-1.5">
-                <dt className="font-medium text-hud-text">SOP preparation time</dt>
-                <dd className="text-hud-subtle">
-                  QA reported a drop from 7 to 4 hours per document.
-                </dd>
-              </div>
-              <div className="space-y-1.5">
-                <dt className="font-medium text-hud-text">QA team output</dt>
-                <dd className="text-hud-subtle">
-                  QA separately reported an increase from 53 to 75 SOPs per month.
-                </dd>
-              </div>
-            </dl>
-            <Link
-              href="/projects/quiver-multimodal-agent-operations"
-              className="inline-flex items-center gap-1.5 font-medium"
-            >
-              Read the Quiver case study
-              <ArrowUpRight aria-hidden="true" className="size-4" />
-            </Link>
-          </div>
-        </div>
-      </section>
-
       <section aria-labelledby="background-title" className="grid gap-12 lg:grid-cols-[minmax(0,1fr)_minmax(0,1fr)] lg:gap-16">
         <div className="space-y-5">
           <h2 id="background-title" className="text-3xl text-hud-text sm:text-4xl">
@@ -196,11 +144,15 @@ export default function HomePage() {
           <p className="text-base leading-relaxed text-hud-subtle">
             Today that means agent and voice workflows at Lean Tech. Before
             that it meant smart-meter ML and on-device vision at Solenium.
-            Earlier, I worked full-time on Azure OpenAI and RAG applications at Magnus (May 2023–July 2024). I like problems that cross those boundaries.
+            Earlier, I worked full-time on Azure OpenAI and RAG applications at Magnus.
+          </p>
+          <p className="text-base leading-relaxed text-hud-subtle lg:hidden">
+            Based in Campinas, Brazil. I studied Engineering Physics at
+            Universidad Nacional de Colombia.
           </p>
           <div className="flex flex-wrap gap-x-6 gap-y-2 pt-1 text-sm font-medium">
             <Link href="/about">More about me</Link>
-            <a href="mailto:daniestebanc@hotmail.com">daniestebanc@hotmail.com</a>
+            <a href="mailto:daniel@carjes232.dev">daniel@carjes232.dev</a>
           </div>
         </div>
 

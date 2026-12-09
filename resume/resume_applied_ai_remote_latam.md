@@ -3,54 +3,53 @@ Applied AI Engineer — Forward Deployment, Agents & Evaluation
 
 Campinas, Brazil (Remote LATAM / Americas) · +55 (19) 99163-7317
 
-\mbox{daniestebanc@hotmail.com} · [linkedin.com/in/dancarjes](https://linkedin.com/in/dancarjes) · [github.com/carjes232](https://github.com/carjes232) · [dev.danielcardenas.dev](https://dev.danielcardenas.dev)
+\mbox{daniel@carjes232.dev} · [linkedin.com/in/dancarjes](https://linkedin.com/in/dancarjes) · [github.com/carjes232](https://github.com/carjes232) · [danielcardenas.dev](https://danielcardenas.dev)
 
 ## Profile
 
-Applied AI engineer who works side by side with business teams to scope, build, and deploy AI workflows. Brings Python and TypeScript backend engineering, agent evaluation, and production ownership across document and voice systems.
+Applied AI engineer (professional ML since 2023) who works side by side with business teams to scope, build and deploy AI workflows. Sole engineer on a production Teams document agent and an inherited voice agent (~37k calls in Q3 2026), owning Python/TypeScript backends, evaluation and production support.
 
 ## Experience
 
-**Lean Tech — AI Engineer** · Remote · Feb 2026 – Present
+**Lean Tech — AI Engineer** · Contract (full-time) · Remote · Feb 2026 – Present
 
-- Partnered with logistics QA to map how they create, edit, and approve SOPs and flowcharts. Led Quiver engineering, Teams rollout, and production operations, with QA sign-off on every draft.
-- QA leadership estimated **636 hours recovered over four months** (**159 hours per month on average**) and reported SOP preparation falling from **7 to 4 hours per document**.
-- Rebuilt editable Visio flowcharts, tested rendering alternatives against native files, and improved editing behavior with QA feedback after rollout.
-- Took over SST as sole developer of an inherited Vapi platform with **36,897 recorded calls in Q3 2026**; improved voicemail handling, call termination and contextual prompts, and added Google/Microsoft corporate sign-in.
-- Built cost-aware single-turn tests and multi-turn adversarial simulations with AI-assisted review. Retrospective audits showed ~70.1% lower mean recorded cost among costed calls; missing billing and different cohorts limit attribution.
-- Advise on CRM integration and contribute focused identity/delivery fixes; extend document and operational workflows with Python, TypeScript, APIs, SQL and human-review controls.
+- Sole engineer for Quiver, a Microsoft Teams assistant that drafts editable SOPs and Visio flowcharts for logistics QA. QA leadership estimated **~636 hours saved over four months** across 212 documents (SOP prep down from 7 to 4 hours). Owned architecture, AWS EC2 deployment and production support; ran separate DEV/PROD environments, added Slack delay alerts and request recovery. 32 requesters used it in October 2026.
+- Rebuilt flowchart generation as a three-agent loop (orchestrator, Python-script generator, visual judge with automated correction); caught Visio rendering mismatches before release, compared renderers against reference Visio files to adopt Aspose, and fixed editable layouts with an analyst.
+- Took over an inherited Vapi voice-agent platform as sole developer (**36,897 recorded calls in Q3 2026**); diagnosed ~10-minute voicemail loops, switched to Vapi voicemail detection, hardened end-call logic, and built single-turn tests and multi-turn adversarial simulations.
+- Voice cost audit (retrospective, late Aug vs. early Sep 2026 cohorts): **~70% lower mean recorded cost per call with cost data**; added Google/Microsoft corporate sign-in.
 
-**Solenium — ML Engineer / Firmware Developer** · Medellín · Jan 2025 – Feb 2026
+**Solenium — ML Engineer / Firmware Developer** · Full-time · On-site · Medellín · Jan 2025 – Feb 2026
 
-- Led the ML component of a smart-meter energy-disaggregation platform, integrating inference with embedded Linux/Yocto, telemetry, retraining and device recovery; historically reported operation at **10 Hz with sub-2-second inference**.
+- Led the ML component of a smart-meter energy-disaggregation platform, integrating inference with embedded Linux/Yocto, telemetry, retraining and device recovery, running at **10 Hz with sub-2-second inference**.
 - Developed field-attendance computer vision with face matching, liveness, OCR, offline handling and API integration; supported physical-device debugging and operational handover.
-- Championed AI coding-tool adoption and helped organize cross-functional prototyping workshops with technical and business stakeholders.
 
 **XM S.A. E.S.P. — Market Development Analyst** · Medellín · Jul 2024 – Jan 2025
 
-- Built Python/pandas reconciliation across databases, files and APIs, producing auditable reports and resolving operational discrepancies with stakeholders.
+- At Colombia's electricity market operator, built Python/pandas/SQL reconciliation across databases, files and APIs, producing auditable reports and resolving operational discrepancies with stakeholders.
 
-**Magnus — Machine Learning Engineer (Full-time)** · Remote · May 2023 – Jul 2024
+**Magnus — Machine Learning Engineer** · Full-time · Remote · May 2023 – Jul 2024
 
-- Built Azure OpenAI applications for clinical simulations, medical training and survey feedback, with prompt testing/evaluation and RAG retrieval workflows.
+- Built Azure OpenAI applications for clinical simulations, medical training and survey-feedback analysis, with prompt testing and evaluation.
+- Implemented RAG with FAISS and PostgreSQL vector search behind Flask APIs, and compared OpenAI, SBERT and Cohere embeddings for retrieval quality.
 
 ## Selected Projects
 
-- **Multilingual RAG:** FastAPI, BGE-M3, pgvector, local models and source citations; retrieval and latency evaluation.
-- **Backend automation:** idempotent Python/SQLite ledger reconciliation, effective-dated policies, atomic writes, deterministic payment keys and regression checks.
-- **Agent/platform operations:** directed personal browser and messaging controls with identity rechecks, bounded queues and uncertainty-aware delivery; coordinated security reviews and Linux incident diagnosis with agent collaborators.
-- **Connected systems:** ESP32/Azure MQTT/TLS telemetry, camera/OCR monitoring and confirmed voice-to-inventory workflows.
+- **[Multilingual RAG](https://github.com/carjes232/multilingual-multihop-rag):** FastAPI, BGE-M3, pgvector, local models and source citations; retrieval and latency evaluation.
+- **Multi-agent engineering controls:** model routing, isolated Git worktrees, persistent workers, durable callbacks and independent acceptance of agent output.
+- **Connected systems:** ESP32/Azure MQTT/TLS telemetry, camera/OCR monitoring and voice-to-inventory flows.
 
 ## Technical Skills
 
-**AI & data:** Python, RAG, agents, Azure OpenAI, Gemini, LangGraph, evaluation, guardrails, OCR, PostgreSQL/pgvector, FAISS, Pinecone, SQLite, pandas
+**AI & data:** Python, LLM agents, LLM evaluation, RAG, embeddings, LangGraph, Azure OpenAI, Gemini, Vapi, SQL, PostgreSQL/pgvector, FAISS, pandas
 
-**Product & platform:** FastAPI, Flask, TypeScript, React, Supabase, REST, MCP, Docker, CI/CD, Azure/AWS, Linux, audit trails, idempotency, access controls
+**Backend & platform:** FastAPI, Flask, TypeScript, React, REST, MCP, Docker, GitHub Actions, AWS EC2, Azure, Linux
 
 **Embedded:** C, STM32, FreeRTOS, ESP32, Yocto, MQTT, telemetry, OTA/recovery
 
 ## Education & Languages
 
-B.Sc. Engineering Physics — Universidad Nacional de Colombia, 2025 · IBM AI/Deep Learning and Generative AI certificates · AWS Academy Cloud Foundations
+B.Sc. Engineering Physics — Universidad Nacional de Colombia, 2025 · GPA 4.5/5.0
 
-English — C1 (IELTS 7.0) · Spanish — Native · Portuguese — A2–B1 (self-assessed; not certified)
+Certificates: IBM AI Engineering · IBM Generative AI Engineering with LLMs · Stanford Machine Learning
+
+English — C1 (IELTS 7.0) · Spanish — Native · Portuguese — Intermediate

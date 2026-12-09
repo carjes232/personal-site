@@ -54,7 +54,7 @@ function Footer() {
           <p>Applied AI, backend and edge systems.</p>
         </div>
         <nav aria-label="Contact and profiles" className="flex flex-wrap gap-x-5 gap-y-2">
-          <a href="mailto:daniestebanc@hotmail.com">Email</a>
+          <a href="mailto:daniel@carjes232.dev">Email</a>
           <a href="https://github.com/carjes232" target="_blank" rel="noopener noreferrer">
             GitHub
           </a>

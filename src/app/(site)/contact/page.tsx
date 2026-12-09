@@ -28,11 +28,11 @@ export default function ContactPage() {
         </p>
         <div className="mt-6 grid gap-3 md:grid-cols-3">
           <a
-            href="mailto:daniestebanc@hotmail.com"
+            href="mailto:daniel@carjes232.dev"
             className="flex items-center gap-3 rounded-lg border border-hud-border/60 bg-hud-surface-alt/60 p-4 text-sm font-semibold text-hud-accent transition hover:border-hud-accent/60 hover:text-hud-accent-strong"
           >
             <Mail className="size-4" />
-            daniestebanc@hotmail.com
+            daniel@carjes232.dev
           </a>
           <a
             href="https://www.linkedin.com/in/dancarjes/"

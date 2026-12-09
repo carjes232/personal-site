@@ -112,7 +112,13 @@ export function CmdPalette({ items }: CmdPaletteProps) {
       <Dialog.Portal>
         <Dialog.Overlay className="fixed inset-0 z-40 bg-black/60 backdrop-blur-sm" />
         <Dialog.Content className="fixed inset-x-0 top-[10%] z-50 mx-auto w-full max-w-2xl">
+          <Dialog.Title className="sr-only">Search portfolio</Dialog.Title>
+          <Dialog.Description className="sr-only">
+            Search projects, notes, and pages.
+          </Dialog.Description>
           <Command
+            label="Search portfolio"
+            shouldFilter={false}
             className="hud-panel overflow-hidden rounded-lg bg-hud-surface/95 shadow-xl"
           >
             <div className="flex items-center gap-2 border-b border-hud-border/60 p-3 text-sm">
@@ -129,12 +135,11 @@ export function CmdPalette({ items }: CmdPaletteProps) {
               </span>
             </div>
             <Command.List className="max-h-[420px] overflow-y-auto">
-              {results.length === 0 ? (
-                <Command.Empty className="p-6 text-sm text-hud-subtle">
-                  No matches. Try a different keyword.
-                </Command.Empty>
-              ) : (
-                <div className="space-y-1 p-2">
+              <Command.Empty className="p-6 text-sm text-hud-subtle">
+                No matches. Try a different keyword.
+              </Command.Empty>
+              {results.length > 0 ? (
+                <Command.Group className="space-y-1 p-2">
                   {results.map((item) => (
                     <Command.Item
                       key={item.id}
@@ -160,8 +165,8 @@ export function CmdPalette({ items }: CmdPaletteProps) {
                       <ArrowUpRight className="size-4 text-hud-border transition group-hover:text-hud-accent" />
                     </Command.Item>
                   ))}
-                </div>
-              )}
+                </Command.Group>
+              ) : null}
             </Command.List>
           </Command>
         </Dialog.Content>
