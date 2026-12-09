@@ -13,7 +13,7 @@ Applied AI engineer (professional ML since 2023) working directly with operation
 
 **Lean Tech — AI Engineer** · Contract (full-time) · Remote · Feb 2026 – Present
 
-- Sole engineer for Quiver, a Microsoft Teams assistant that drafts editable SOPs and Visio flowcharts for logistics QA; owned architecture, AWS EC2 deployment and production support. Ran separate DEV/PROD environments; added Slack delay alerts and recovery of affected requests. In October 2026, **32 requesters generated 144 initial documents** (105 SOPs, 32 flowcharts).
+- Sole engineer for Quiver, a Microsoft Teams assistant that drafts editable SOPs and Visio flowcharts for logistics QA. QA leadership estimated **~636 hours saved over four months** across 212 documents (SOP prep down from 7 to 4 hours). Owned architecture, AWS EC2 deployment and production support; ran separate DEV/PROD environments, added Slack delay alerts and request recovery. 32 requesters used it in October 2026.
 - Rebuilt flowchart generation as a three-agent loop (orchestrator, Python-script generator, visual judge with automated correction); caught Visio rendering mismatches before release, compared renderers against reference Visio files to adopt Aspose, and fixed editable layouts with an analyst.
 - Took over an inherited Vapi voice-agent platform as sole developer (**36,897 recorded calls in Q3 2026**); diagnosed ~10-minute voicemail loops, switched to Vapi voicemail detection, hardened end-call logic, and built single-turn tests and multi-turn adversarial simulations.
 - Voice cost audit (retrospective, late Aug vs. early Sep 2026 cohorts): **~70% lower mean recorded cost per call with cost data**; added Google/Microsoft corporate sign-in.
