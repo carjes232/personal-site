@@ -34,7 +34,7 @@ Applied AI engineer (professional ML since 2023) working directly with operation
 
 ## Selected Projects
 
-- **Multilingual RAG:** FastAPI, BGE-M3, pgvector, local models and source citations; retrieval and latency evaluation.
+- **[Multilingual RAG](https://github.com/carjes232/multilingual-multihop-rag):** FastAPI, BGE-M3, pgvector, local models and source citations; retrieval and latency evaluation.
 - **Multi-agent engineering controls:** model routing, isolated Git worktrees, persistent workers, durable callbacks and independent acceptance of agent output.
 - **Connected systems:** ESP32/Azure MQTT/TLS telemetry, camera/OCR monitoring and voice-to-inventory flows.
 

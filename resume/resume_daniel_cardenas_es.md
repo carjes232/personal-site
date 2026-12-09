@@ -34,9 +34,9 @@ Ingeniero de IA aplicada (ML profesional desde 2023). Trabajo directamente con e
 
 ## Proyectos seleccionados
 
-- **RAG multilingüe:** FastAPI, BGE-M3, pgvector, modelos locales y citas; evaluación de recuperación y latencia.
+- **[RAG multilingüe](https://github.com/carjes232/multilingual-multihop-rag):** FastAPI, BGE-M3, pgvector, modelos locales y citas; evaluación de recuperación y latencia.
 - **Controles de ingeniería multiagente:** enrutamiento de modelos, worktrees de Git aislados, workers persistentes, callbacks durables y aceptación independiente del trabajo de los agentes.
-- **Sistemas conectados:** telemetría ESP32/Azure MQTT/TLS, monitoreo con cámara/OCR y flujos confirmados de voz a inventario.
+- **Sistemas conectados:** telemetría ESP32/Azure MQTT/TLS, monitoreo con cámara/OCR y flujos de voz a inventario.
 
 ## Competencias técnicas
 
