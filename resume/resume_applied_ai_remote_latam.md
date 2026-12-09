@@ -23,7 +23,7 @@ Applied AI engineer who works side by side with business teams to scope, build, 
 - Led the ML component of a smart-meter energy-disaggregation platform, integrating inference with embedded Linux/Yocto, telemetry, retraining and device recovery; historically reported operation at **10 Hz with sub-2-second inference**.
 - Developed field-attendance computer vision with face matching, liveness, OCR, offline handling and API integration; supported physical-device debugging and operational handover.
 
-**XM S.A. E.S.P. — Market Development Analyst (Academic Practicum)** · Medellín · Jul 2024 – Jan 2025
+**XM S.A. E.S.P. — Market Development Analyst** · Medellín · Jul 2024 – Jan 2025
 
 - Built Python/pandas reconciliation across databases, files and APIs, producing auditable reports and resolving operational discrepancies with stakeholders.
 

@@ -23,7 +23,7 @@ Ingeniero de IA. Trabajo directamente con equipos operativos para entender sus f
 - Lideré el componente ML de una plataforma de desagregación energética, integrando inferencia con Linux embebido/Yocto, telemetría, reentrenamiento y recuperación de dispositivos; operación históricamente reportada de **10 Hz e inferencia inferior a 2 segundos**.
 - Desarrollé visión para asistencia en campo con reconocimiento facial, detección de vida, OCR, operación offline e integración de APIs; apoyé depuración de dispositivos y entrega operativa.
 
-**XM S.A. E.S.P. — Analista de Desarrollo de Mercados (Práctica académica)** · Medellín · Jul 2024 – Ene 2025
+**XM S.A. E.S.P. — Analista de Desarrollo de Mercados** · Medellín · Jul 2024 – Ene 2025
 
 - Construí reconciliación con Python/pandas entre bases de datos, archivos y APIs, generando reportes auditables y resolviendo discrepancias con las áreas involucradas.
 
