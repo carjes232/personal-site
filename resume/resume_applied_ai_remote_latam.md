@@ -7,16 +7,16 @@ Campinas, Brazil (Remote LATAM / Americas) · +55 (19) 99163-7317
 
 ## Profile
 
-Applied AI engineer (professional ML since 2023) who works side by side with business teams to scope, build and deploy AI workflows. Sole engineer on a production Teams document agent and an inherited voice agent (~37k calls a quarter), owning Python/TypeScript backends, evaluation and production support.
+Applied AI engineer (professional ML since 2023) who works side by side with business teams to scope, build and deploy AI workflows. Sole engineer on a production Teams document agent and an inherited voice agent (~37k calls in Q3 2026), owning Python/TypeScript backends, evaluation and production support.
 
 ## Experience
 
 **Lean Tech — AI Engineer** · Contract (full-time) · Remote · Feb 2026 – Present
 
-- Sole engineer for Quiver, a Microsoft Teams assistant that drafts editable SOPs and Visio flowcharts for logistics QA; owned architecture, AWS EC2 deployment and production support. Added separate DEV/PROD environments, Slack delay alerts and request recovery. In October 2026, **32 requesters generated 144 initial documents (105 SOPs, 32 flowcharts)**.
+- Sole engineer for Quiver, a Microsoft Teams assistant that drafts editable SOPs and Visio flowcharts for logistics QA; owned architecture, AWS EC2 deployment and production support. Ran separate DEV/PROD environments; added Slack delay alerts and recovery of affected requests. In October 2026, **32 requesters generated 144 initial documents** (105 SOPs, 32 flowcharts).
 - Rebuilt flowchart generation as a three-agent loop (orchestrator, Python-script generator, visual judge with automated correction); caught Visio rendering mismatches before release, compared renderers against reference Visio files to adopt Aspose, and fixed editable layouts with an analyst.
 - Took over an inherited Vapi voice-agent platform as sole developer (**36,897 recorded calls in Q3 2026**); diagnosed ~10-minute voicemail loops, switched to Vapi voicemail detection, hardened end-call logic, and built single-turn tests and multi-turn adversarial simulations.
-- Voice cost audit (retrospective, late Aug vs. early Sep 2026 cohorts): **~70% lower mean recorded cost per costed call**; added Google/Microsoft corporate sign-in.
+- Voice cost audit (retrospective, late Aug vs. early Sep 2026 cohorts): **~70% lower mean recorded cost per call with cost data**; added Google/Microsoft corporate sign-in.
 
 **Solenium — ML Engineer / Firmware Developer** · Full-time · On-site · Medellín · Jan 2025 – Feb 2026
 
@@ -36,7 +36,7 @@ Applied AI engineer (professional ML since 2023) who works side by side with bus
 
 - **Multilingual RAG:** FastAPI, BGE-M3, pgvector, local models and source citations; retrieval and latency evaluation.
 - **Multi-agent engineering controls:** model routing, isolated Git worktrees, persistent workers, durable callbacks and independent acceptance of agent output.
-- **Connected systems:** ESP32/Azure MQTT/TLS telemetry, camera/OCR monitoring and confirmed voice-to-inventory workflows.
+- **Connected systems:** ESP32/Azure MQTT/TLS telemetry, camera/OCR monitoring and voice-to-inventory flows.
 
 ## Technical Skills
 
@@ -50,6 +50,6 @@ Applied AI engineer (professional ML since 2023) who works side by side with bus
 
 B.Sc. Engineering Physics — Universidad Nacional de Colombia, 2025 · GPA 4.5/5.0
 
-Certificates: IBM AI Engineering · IBM Generative AI Engineering with LLMs · Stanford/DeepLearning.AI Machine Learning
+Certificates: IBM AI Engineering · IBM Generative AI Engineering with LLMs · Stanford Machine Learning
 
 English — C1 (IELTS 7.0) · Spanish — Native · Portuguese — Intermediate

@@ -7,18 +7,18 @@ Campinas, Brasil · Remoto (UTC−3, horario compatible con EE. UU.) · +55 (19)
 
 ## Perfil
 
-Ingeniero de IA aplicada (ML profesional desde 2023). Trabajo directamente con equipos operativos desde el descubrimiento hasta el despliegue. Único ingeniero de un agente documental en producción en Microsoft Teams y de un agente de voz heredado (~37 mil llamadas por trimestre), responsable de arquitectura, despliegue, evaluación y soporte en Python y TypeScript. Formación en Ingeniería Física y experiencia en ML embebido.
+Ingeniero de IA aplicada (ML profesional desde 2023). Trabajo directamente con equipos operativos desde el descubrimiento hasta el despliegue. Único ingeniero de un agente documental en producción en Microsoft Teams y de un agente de voz heredado (~37 mil llamadas en el T3 de 2026), responsable de despliegue, evaluación y soporte en Python y TypeScript. Formación en Ingeniería Física y experiencia en ML embebido.
 
 ## Experiencia
 
 **Lean Tech — Ingeniero de IA** · Contrato (tiempo completo) · Remoto · Feb 2026 – Presente
 
-- Único ingeniero de Quiver, un asistente en Microsoft Teams que redacta SOP y diagramas de Visio editables para calidad logística; responsable de arquitectura, despliegue en AWS EC2 y soporte en producción. Agregué entornos DEV/PROD separados, alertas de retraso en Slack y recuperación de solicitudes. En octubre de 2026, **32 solicitantes generaron 144 documentos iniciales (105 SOP, 32 diagramas)**.
+- Único ingeniero de Quiver, un asistente en Microsoft Teams que redacta SOP y diagramas de Visio editables para calidad logística; responsable de arquitectura, despliegue en AWS EC2 y soporte en producción. Operé entornos DEV/PROD separados; agregué alertas de retraso en Slack y recuperación de solicitudes afectadas. En octubre de 2026, **32 solicitantes generaron 144 documentos iniciales** (105 SOP, 32 diagramas).
 - Reconstruí la generación de diagramas como un ciclo de tres agentes (orquestador, generador de scripts en Python y juez visual con corrección automática); detecté diferencias de renderizado en Visio antes del lanzamiento, comparé renderizadores con archivos de Visio de referencia para adoptar Aspose y corregí diseños editables con un analista.
 - Asumí como único desarrollador una plataforma heredada de agentes de voz en Vapi (**36.897 llamadas registradas en el tercer trimestre de 2026**); diagnostiqué bucles de buzón de voz de ~10 minutos, cambié a la detección de buzón de Vapi, reforcé la lógica de fin de llamada y construí pruebas de un turno y simulaciones adversariales de varios turnos.
 - Auditoría de costos de voz (retrospectiva, cohortes de finales de agosto vs. inicios de septiembre de 2026): **~70 % menos costo medio registrado por llamada con costo**; agregué inicio de sesión corporativo con Google/Microsoft.
 
-**Solenium — Ingeniero de ML / Desarrollador de Firmware** · Tiempo completo · Presencial · Medellín · Ene 2025 – Feb 2026
+**Solenium — Ingeniero de ML / Desarrollador de Firmware** · Tiempo completo · Medellín · Ene 2025 – Feb 2026
 
 - Lideré el componente ML de una plataforma de desagregación energética, integrando inferencia con Linux embebido/Yocto, telemetría, reentrenamiento y recuperación de dispositivos, operando a **10 Hz con inferencia en menos de 2 segundos**.
 - Desarrollé visión por computador para control de asistencia en campo con reconocimiento facial, detección de vida, OCR, operación offline e integración de APIs; apoyé depuración de dispositivos y entrega operativa.
@@ -50,6 +50,6 @@ Ingeniero de IA aplicada (ML profesional desde 2023). Trabajo directamente con e
 
 Ingeniero Físico — Universidad Nacional de Colombia, 2025 · Promedio 4,5/5,0
 
-Certificados: IBM AI Engineering · IBM Generative AI Engineering with LLMs · Machine Learning (Stanford/DeepLearning.AI)
+Certificados: IBM AI Engineering · IBM Generative AI Engineering with LLMs · Machine Learning (Stanford)
 
 Inglés — C1 (IELTS 7,0) · Español — Nativo · Portugués — Intermedio
