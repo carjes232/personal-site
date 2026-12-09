@@ -26,9 +26,9 @@ const FEATURED_SLUGS = [
 const AREAS: { track: ProjectTrack; title: string; description: string }[] = [
   {
     track: "ai-backend",
-    title: "AI workflows and backends",
+    title: "Enterprise AI deployment",
     description:
-      "Agents, voice and document workflows, retrieval, evaluation, and the APIs and state that keep them honest.",
+      "Workflow discovery, document and voice agents, evaluation, and production integrations.",
   },
   {
     track: "firmware",
@@ -109,10 +109,9 @@ export default function HomePage() {
               Selected work
             </h2>
             <p className="text-base leading-relaxed text-hud-subtle">
-              Four projects that show the range: a document-agent platform,
-              voice-agent reliability, on-device vision in the field, and a
-              small service built around security boundaries. Each case study
-              says what I did and what the evidence supports.
+              Quiver shows how I work with a team from discovery through rollout.
+              The other projects cover production voice reliability, computer
+              vision in the field, and secure file delivery.
             </p>
           </div>
           <Link
@@ -133,56 +132,49 @@ export default function HomePage() {
       <section aria-labelledby="evidence-title" className="space-y-10">
         <div className="max-w-2xl space-y-3">
           <h2 id="evidence-title" className="text-3xl text-hud-text sm:text-4xl">
-            Evidence, with its limits
+            Quiver in production
           </h2>
           <p className="text-base leading-relaxed text-hud-subtle">
-            Numbers in my case studies come with their scope attached. One
-            example, from the employee follow-up voice agent:
+            I worked with logistics QA to fit SOP and flowchart drafting into
+            their Microsoft Teams workflow, with analysts responsible for review
+            and sign-off.
           </p>
         </div>
 
         <div className="grid gap-10 rounded-lg border border-hud-border/80 bg-hud-surface p-6 sm:p-10 lg:grid-cols-[minmax(0,0.7fr)_minmax(0,1.3fr)] lg:gap-14">
           <div>
             <p className="font-display text-6xl leading-none tabular-nums text-hud-text sm:text-7xl">
-              <span aria-hidden="true">≈70%</span>
-              <span className="sr-only">About 70 percent</span>
+              159 h
             </p>
             <p className="mt-4 max-w-xs text-sm leading-relaxed text-hud-subtle">
-              lower recorded mean cost among costed calls, comparing
-              retrospective cohorts before and after a voicemail-detection fix
+              per month on average, based on QA&apos;s four-month capacity estimate
             </p>
           </div>
 
           <div className="space-y-6 text-sm leading-relaxed">
             <p className="text-base text-hud-text/90">
-              In one export, 284 of 909 calls ran to the time limit while the
-              agent kept answering a voicemail greeting. After the detection
-              fix, mean recorded cost among calls with billing data fell about
-              70.1%.
+              QA leadership estimated 636 hours recovered across 212 documents
+              in four months.
             </p>
             <dl className="grid gap-5 sm:grid-cols-2">
               <div className="space-y-1.5">
-                <dt className="font-medium text-hud-text">What it shows</dt>
+                <dt className="font-medium text-hud-text">SOP preparation time</dt>
                 <dd className="text-hud-subtle">
-                  Lower recorded cost after the change, and in a later
-                  seven-week window no recorded call lasted 590 seconds or
-                  more; shorter maximum-duration endings still occurred.
+                  QA reported a drop from 7 to 4 hours per document.
                 </dd>
               </div>
               <div className="space-y-1.5">
-                <dt className="font-medium text-hud-text">What it doesn&apos;t</dt>
+                <dt className="font-medium text-hud-text">QA team output</dt>
                 <dd className="text-hud-subtle">
-                  A causal or invoice-reconciled saving: some calls lack billing
-                  records and the call mix changed. The separate 80.73% prompt
-                  reduction comes from 12 synthetic test cases, not voice bills.
+                  QA separately reported an increase from 53 to 75 SOPs per month.
                 </dd>
               </div>
             </dl>
             <Link
-              href="/projects/sst-voice-agent-reliability"
+              href="/projects/quiver-multimodal-agent-operations"
               className="inline-flex items-center gap-1.5 font-medium"
             >
-              Read the voice-agent case study
+              Read the Quiver case study
               <ArrowUpRight aria-hidden="true" className="size-4" />
             </Link>
           </div>

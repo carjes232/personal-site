@@ -18,8 +18,10 @@ export const metadata: Metadata = {
   description:
     profile.summary,
   keywords: [
-    "Firmware",
-    "Embedded",
+    "Forward Deployed Engineering",
+    "Enterprise AI",
+    "AI Deployment",
+    "Workflow Automation",
     "Backend",
     "Python",
     "Go",
@@ -27,7 +29,6 @@ export const metadata: Metadata = {
     "AI",
     "Full Stack",
     "Next.js",
-    "AI Automation",
     "Edge ML",
   ],
   authors: [{

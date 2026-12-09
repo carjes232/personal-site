@@ -3,15 +3,17 @@ export const SITE_URL = "https://danielcardenas.dev";
 export const profile = {
   name: "Daniel Esteban Cardenas Jerez",
   displayName: "Daniel Cardenas",
-  headline: "AI & Systems Engineer — Applied AI, Backend & Edge ML",
+  headline: "AI Engineer — Forward-Deployed AI & Enterprise Workflows",
   location: "Campinas, Brazil",
-  summary: "Engineering Physics graduate building applied AI, backend services and connected systems, with evaluation, provenance, human review and failure handling.",
-  reviewedOn: "2026-11-03",
+  summary: "I work directly with operations teams to understand how they work, build AI into their existing tools, and own the rollout and iteration in production. At Lean Tech, I led engineering for Quiver, a Microsoft Teams agent for logistics QA.",
+  reviewedOn: "2026-12-09",
   links: {
     github: "https://github.com/carjes232",
     linkedin: "https://www.linkedin.com/in/dancarjes/",
     email: "mailto:daniestebanc@hotmail.com",
     resume: "/resume.pdf",
+    resumeLatamEnglish: "/resume-latam-en.pdf",
+    resumeSpanish: "/resume-es.pdf",
   },
   experience: [
     { organization: "Lean Tech", role: "AI Engineer", start: "2026-02", end: null },
@@ -30,7 +32,7 @@ export const profile = {
     "Project volume describes platform activity, not solely personal contribution.",
     "SST cost comparison is retrospective and limited to recorded costs; billing missingness and changing cohorts prevent causal realized-savings claims.",
     "SST 80.73% input-token reduction covers 12 matched synthetic development cases, not actual voice invoices or global quality.",
-    "Quiver's reported manual baseline is 6–8 hours per SOP and per flowchart; accepted output counts and net human time saved remain unmeasured.",
+    "Quiver's case study distinguishes QA leadership's four-month capacity estimate from scoped Teams delivery telemetry.",
     "Personal browser automation was directed and reviewed with agent-assisted implementation; synthetic tests do not establish production-scale reliability.",
   ],
 } as const;

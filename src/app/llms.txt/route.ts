@@ -1,5 +1,5 @@
 import { getAllProjects } from "@/lib/content";
-import { SITE_URL } from "@/lib/profile";
+import { profile, SITE_URL } from "@/lib/profile";
 
 export const dynamic = "force-static";
 
@@ -7,7 +7,7 @@ export function GET() {
   const text = [
     "# Daniel Cardenas",
     "",
-    "> Applied AI, backend and edge systems engineer. Public, sanitized portfolio; private source evidence is not exposed.",
+    `> ${profile.headline}. ${profile.summary}`,
     "",
     "## Profile",
     `- [Human-readable profile](${SITE_URL}/profile): experience, languages, skills and evidence limits.`,

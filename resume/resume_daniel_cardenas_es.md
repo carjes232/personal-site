@@ -1,5 +1,5 @@
 # Daniel Esteban Cardenas Jerez
-Ingeniero de IA y Sistemas — IA Aplicada, Backend y Edge ML
+Ingeniero de IA — Despliegue con equipos de negocio
 
 Campinas, Brasil (Remoto LATAM / Américas) · +55 (19) 99163-7317
 
@@ -7,15 +7,17 @@ Campinas, Brasil (Remoto LATAM / Américas) · +55 (19) 99163-7317
 
 ## Perfil
 
-Ingeniero físico que desarrolla sistemas prácticos de IA para documentos, voz, datos operativos y dispositivos conectados. Combino Python y backend con recuperación de información, evaluación, visión por computador y Linux embebido. Convierto las salidas del modelo en decisiones revisables mediante estado explícito, autorización, trazabilidad y manejo de fallos.
+Ingeniero de IA. Trabajo directamente con equipos operativos para entender sus flujos de trabajo y llevar soluciones a producción. Desarrollo agentes e integraciones con Python y TypeScript y los mejoro con evaluaciones y comentarios de los usuarios.
 
 ## Experiencia
 
 **Lean Tech — Ingeniero de IA** · Remoto · Feb 2026 – Presente
 
-- Lidero arquitectura, alcance y aceptación de Quiver, un asistente documental en Teams con **32 usuarios activos y 144 solicitudes entregadas por primera vez en octubre de 2026**, incluidos **105 SOPs/instrucciones y 32 diagramas de flujo**; coordino implementación asistida por IA y controles de fuentes, identidad y entrega.
-- Soy responsable de mejoras de confiabilidad y evaluación en una plataforma heredada y colaborativa de voz en español. Cohortes retrospectivas mostraron un **costo medio registrado ~70,1% menor entre llamadas con costo disponible** ($0,150631 → $0,045053); datos faltantes y diferencias entre cohortes limitan la interpretación causal.
-- Diseño evaluaciones reproducibles de prompts, separo fallos confirmados de casos ambiguos y conservo resultados inconclusos sin afirmar superioridad de un modelo.
+- Trabajé con analistas y líderes de calidad en logística para entender cómo redactan, editan y aprueban procedimientos y diagramas. Lideré la ingeniería, el despliegue en Microsoft Teams y la operación de Quiver. Calidad mantuvo la aprobación final.
+- El equipo de calidad estimó **636 horas recuperadas durante cuatro meses** (**159 horas mensuales en promedio**) y reportó una reducción de **7 a 4 horas por procedimiento**.
+- Reconstruí la generación de diagramas editables en Visio, comparé alternativas con archivos nativos y mejoré la edición tras el despliegue con comentarios del equipo de calidad.
+- Asumí SST como único desarrollador tras el relevo del ingeniero anterior: plataforma Vapi heredada con **36.897 llamadas registradas en el tercer trimestre de 2026**; mejoré buzón, terminación y prompts contextuales, y añadí acceso corporativo con Google/Microsoft.
+- Desarrollé pruebas de respuesta única y simulaciones adversariales multiturno con revisión asistida por IA. Auditorías retrospectivas mostraron un costo medio registrado ~70,1% menor entre llamadas con costo disponible; datos faltantes y cohortes distintas limitan la atribución.
 - Asesoro integraciones CRM y contribuyo correcciones específicas de identidad y entrega; extiendo flujos documentales y operativos con Python, TypeScript, APIs, SQL y revisión humana.
 
 **Solenium — Ingeniero de ML / Desarrollador de Firmware** · Medellín · Ene 2025 – Feb 2026

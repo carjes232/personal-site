@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { ArrowDown, Github, Linkedin, Mail } from "lucide-react";
+import { profile } from "@/lib/profile";
 
 const FACTS = [
   {
@@ -34,13 +35,10 @@ export function PortfolioHero() {
           Daniel Cardenas
         </h1>
         <p className="font-display text-2xl leading-snug text-hud-text/90 sm:text-[1.7rem]">
-          Applied AI engineer, working across backend services and edge
-          devices.
+          {profile.headline}
         </p>
         <p className="max-w-2xl text-base leading-relaxed text-hud-subtle sm:text-lg">
-          I build practical systems around models (agent and voice workflows,
-          APIs, embedded hardware) and I try to be precise about what the
-          evidence shows and what it doesn&apos;t.
+          {profile.summary}
         </p>
         <div className="flex flex-wrap items-center gap-3 pt-1">
           <Link
