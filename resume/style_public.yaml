@@ -1,5 +1,5 @@
 documentclass: extarticle
-fontsize: 9pt
+fontsize: 10pt
 geometry: margin=1.15cm
 colorlinks: true
 linkcolor: black
@@ -14,4 +14,4 @@ header-includes:
   - \titleformat{\section}{\Large\bfseries}{}{0pt}{}
   - \titleformat{\subsection}{\normalsize\bfseries}{}{0pt}{}
   - \setlength{\parskip}{3pt}
-  - \setlist[itemize]{noitemsep,topsep=2pt,parsep=0pt,leftmargin=13pt}
+  - \setlist[itemize]{itemsep=1.3pt,topsep=2pt,parsep=0pt,leftmargin=13pt}

@@ -11,22 +11,19 @@ Ingeniero de IA. Trabajo directamente con equipos operativos para entender sus f
 
 ## Experiencia
 
-**Lean Tech — Ingeniero de IA** · Remoto · Feb 2026 – Presente
+**Lean Tech — Ingeniero de IA** · Contrato · Remoto · Feb 2026 – Presente
 
-- Trabajé con analistas y líderes de calidad en logística para entender cómo redactan, editan y aprueban procedimientos y diagramas. Lideré la ingeniería, el despliegue en Microsoft Teams y la operación de Quiver. Calidad mantuvo la aprobación final.
-- El equipo de calidad estimó **636 horas recuperadas durante cuatro meses** (**159 horas mensuales en promedio**) y reportó una reducción de **7 a 4 horas por procedimiento**.
-- Reconstruí la generación de diagramas editables en Visio, comparé alternativas con archivos nativos y mejoré la edición tras el despliegue con comentarios del equipo de calidad.
-- Asumí SST como único desarrollador tras el relevo del ingeniero anterior: plataforma Vapi heredada con **36.897 llamadas registradas en el tercer trimestre de 2026**; mejoré buzón, terminación y prompts contextuales, y añadí acceso corporativo con Google/Microsoft.
-- Desarrollé pruebas de respuesta única y simulaciones adversariales multiturno con revisión asistida por IA. Auditorías retrospectivas mostraron un costo medio registrado ~70,1% menor entre llamadas con costo disponible; datos faltantes y cohortes distintas limitan la atribución.
-- Asesoro integraciones CRM y contribuyo correcciones específicas de identidad y entrega; extiendo flujos documentales y operativos con Python, TypeScript, APIs, SQL y revisión humana.
+- Lideré la ingeniería y el despliegue de Quiver en Microsoft Teams. Trabajé con calidad logística para mapear la redacción, edición y aprobación de procedimientos y diagramas.
+- Comparé el renderizado de Visio con archivos nativos y corregí problemas de edición con los analistas. Calidad mantuvo la aprobación final.
+- Asumí un agente de voz en producción. Mejoré el manejo de buzones y el cierre de llamadas, y probé fallos en conversaciones de uno y varios turnos.
+- Implementé integraciones en Python y TypeScript con revisión humana, registros de auditoría y recuperación de solicitudes fallidas.
 
 **Solenium — Ingeniero de ML / Desarrollador de Firmware** · Medellín · Ene 2025 – Feb 2026
 
 - Lideré el componente ML de una plataforma de desagregación energética, integrando inferencia con Linux embebido/Yocto, telemetría, reentrenamiento y recuperación de dispositivos; operación históricamente reportada de **10 Hz e inferencia inferior a 2 segundos**.
 - Desarrollé visión para asistencia en campo con reconocimiento facial, detección de vida, OCR, operación offline e integración de APIs; apoyé depuración de dispositivos y entrega operativa.
-- Impulsé la adopción de herramientas de programación con IA y ayudé a organizar talleres de prototipado con equipos técnicos y de negocio.
 
-**XM S.A. E.S.P. — Analista de Desarrollo de Mercados** · Medellín · Jul 2024 – Ene 2025
+**XM S.A. E.S.P. — Analista de Desarrollo de Mercados (Práctica académica)** · Medellín · Jul 2024 – Ene 2025
 
 - Construí reconciliación con Python/pandas entre bases de datos, archivos y APIs, generando reportes auditables y resolviendo discrepancias con las áreas involucradas.
 
@@ -38,14 +35,13 @@ Ingeniero de IA. Trabajo directamente con equipos operativos para entender sus f
 
 - **RAG multilingüe:** FastAPI, BGE-M3, pgvector, modelos locales y citas; evaluación de recuperación y latencia.
 - **Automatización backend:** reconciliación idempotente Python/SQLite, políticas con vigencia, escrituras atómicas, identificadores deterministas y pruebas de regresión.
-- **Operación de agentes/plataformas:** dirigí controles personales de navegador y mensajería con verificación de identidad, colas acotadas y estados de entrega incierta; coordiné revisiones de seguridad y diagnóstico Linux con colaboradores de IA.
 - **Sistemas conectados:** telemetría ESP32/Azure MQTT/TLS, monitoreo con cámara/OCR y flujos confirmados de voz a inventario.
 
 ## Competencias Técnicas
 
-**IA y datos:** Python, RAG, agentes, Azure OpenAI, Gemini, LangGraph, evaluación, guardrails, OCR, PostgreSQL/pgvector, FAISS, Pinecone, SQLite, pandas
+**IA y datos:** Python, agentes LLM, evaluación, RAG, LangGraph, Azure OpenAI, Gemini, PostgreSQL/pgvector, FAISS
 
-**Producto y plataforma:** FastAPI, Flask, TypeScript, React, Supabase, REST, MCP, Docker, CI/CD, Azure/AWS, Linux, auditoría, idempotencia, controles de acceso
+**Backend y plataforma:** FastAPI, TypeScript, React, REST, MCP, Docker, CI/CD, AWS, Azure, Linux
 
 **Embebidos:** C, STM32, FreeRTOS, ESP32, Yocto, MQTT, telemetría, OTA/recuperación
 

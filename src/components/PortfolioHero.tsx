@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { ArrowDown, Github, Linkedin, Mail } from "lucide-react";
+import { ArrowUpRight, Github, Linkedin, Mail } from "lucide-react";
 import { profile } from "@/lib/profile";
 
 const FACTS = [
@@ -25,31 +25,31 @@ export function PortfolioHero() {
   return (
     <section
       aria-labelledby="hero-title"
-      className="grid gap-12 pb-4 lg:grid-cols-[minmax(0,1.35fr)_minmax(0,0.65fr)] lg:gap-16"
+      className="grid gap-8 pb-2 lg:grid-cols-[minmax(0,1.35fr)_minmax(0,0.65fr)] lg:gap-16 lg:pb-4"
     >
-      <div className="space-y-7">
+      <div className="space-y-5 sm:space-y-7">
         <h1
           id="hero-title"
-          className="text-5xl leading-[1.05] text-hud-text sm:text-6xl"
+          className="text-4xl leading-[1.05] text-hud-text sm:text-6xl"
         >
           Daniel Cardenas
         </h1>
         <p className="font-display text-2xl leading-snug text-hud-text/90 sm:text-[1.7rem]">
-          {profile.headline}
+          I build production AI with the teams who use it.
         </p>
         <p className="max-w-2xl text-base leading-relaxed text-hud-subtle sm:text-lg">
           {profile.summary}
         </p>
         <div className="flex flex-wrap items-center gap-3 pt-1">
           <Link
-            href="#work"
+            href="/projects/quiver-multimodal-agent-operations"
             className="inline-flex items-center gap-2 rounded-md bg-hud-text px-5 py-2.5 text-sm font-medium !text-hud-bg transition hover:bg-hud-accent-strong hover:!text-hud-bg"
           >
-            Selected work
-            <ArrowDown aria-hidden="true" className="size-4" />
+            See the Quiver rollout
+            <ArrowUpRight aria-hidden="true" className="size-4" />
           </Link>
           <a
-            href="/resume.pdf"
+            href={profile.links.resume}
             className="inline-flex items-center rounded-md border border-hud-border px-5 py-2.5 text-sm font-medium !text-hud-text transition hover:border-hud-subtle"
           >
             Résumé (PDF)
@@ -87,7 +87,7 @@ export function PortfolioHero() {
         </ul>
       </div>
 
-      <aside aria-label="Background at a glance" className="lg:border-l lg:border-hud-border/70 lg:pl-10">
+      <aside aria-label="Background at a glance" className="hidden border-l border-hud-border/70 pl-10 lg:block">
         <dl className="divide-y divide-hud-border/60 border-y border-hud-border/60 lg:border-t-0">
           {FACTS.map(({ term, detail }) => (
             <div key={term} className="grid grid-cols-[6.5rem_1fr] gap-4 py-4 text-sm">
